@@ -29,10 +29,10 @@ public class MarceloGaete {
     Boolean openToWork     = true;
 
     List<String> currentlyLearning = new List<String>{
-        'Salesforce Administrator (cert path)',
-        'Platform Developer I',
-        'Data Cloud advanced patterns',
-        'Architecture Design Patterns'
+        'Platform App Builder — in progress 🔥',
+        'Platform Developer I — next up',
+        'Architecture Design Patterns',
+        'Integration & Data Architecture'
     };
 }
 ```
@@ -52,8 +52,9 @@ public class MarceloGaete {
 | 🟢 Marketing Cloud Email Specialist | ✅ Active |
 | 🟢 Flosum Certified Professional | ✅ Active |
 | 🟢 Scrum Foundation Professional | ✅ Active |
-| 🎯 Salesforce Administrator | 🔜 Next |
-| 🎯 Platform Developer I | 🔜 In progress |
+| 🔥 Platform App Builder | 📖 In progress |
+| 🎯 Platform Developer I | 🔜 Next |
+| 🎯 Application Architect | 🏁 Goal 2027 |
 
 ---
 
@@ -112,13 +113,13 @@ public class MarceloGaete {
 2025 ──── Salesforce Consultant @ GFT Technologies
           └─ Data Cloud · AI · Advanced Integrations · DevOps (Flosum)
 
-2026 ──── [IN PROGRESS] Platform Developer I + Salesforce Admin
+2026 ──── [NOW] Platform App Builder 🔥 → Platform Developer I
           └─ Target: Application Architect credentials
 
-2027 ──── System Architect path
+2027 ──── Application Architect 🏗️
           └─ Integration Architecture · Data Architecture · Security
 
-2028 ──── CTA - Certified Technical Architect 🏆
+2028 ──── System Architect → CTA 🏆
 ```
 
 ---
