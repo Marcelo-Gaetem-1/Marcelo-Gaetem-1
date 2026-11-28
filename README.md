@@ -1,12 +1,12 @@
 <div align="center">
 
 # Hi, I'm Marcelo Gaete 👋
-### Salesforce Consultant → Architect in progress 🏗️
+### Salesforce Technical Lead → Architect in progress 🏗️
 
 **Apex · LWC · Flow Builder · Integrations · Data Cloud · AI**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcelo_Gaete-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-gaete-492195190/)
-[![Trailhead](https://img.shields.io/badge/Trailhead-Profile-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://trailhead.salesforce.com)
+[![Trailhead](https://img.shields.io/badge/Trailhead-Profile-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/mgaete10)
 [![Chile](https://img.shields.io/badge/📍_Chile-Remote_/_Hybrid-green?style=for-the-badge)](https://www.linkedin.com/in/marcelo-gaete-492195190/)
 
 </div>
@@ -15,14 +15,14 @@
 
 ## 🚀 About Me
 
-Salesforce Consultant with **3+ years of hands-on experience** designing and implementing scalable solutions across **Sales Cloud, Service Cloud, Marketing Cloud, and Data Cloud**. Currently at **GFT Technologies**, previously at **Deloitte** where I led automation, integration, and development projects for enterprise clients.
+Salesforce Technical Lead with **3+ years of hands-on experience** designing and implementing scalable solutions across **Sales Cloud, Service Cloud, Marketing Cloud, and Data Cloud**. Currently **Technical Lead at GFT Technologies**, previously at **Deloitte** where I led automation, integration, and development projects for enterprise clients.
 
 My path: **Consultant → Developer → Architect**. Every project I build is a step toward the Salesforce CTA.
 
 ```apex
 public class MarceloGaete {
     
-    String currentRole     = 'Salesforce Consultant @ GFT Technologies';
+    String currentRole     = 'Salesforce Technical Lead @ GFT Technologies';
     String focus           = 'Apex · LWC · Flow · REST Integrations · Data Cloud · AI';
     String goal            = 'Salesforce Application Architect → CTA';
     String superpower      = 'Turning complex business processes into elegant Salesforce solutions';
@@ -45,7 +45,7 @@ public class MarceloGaete {
 |---|---|
 | 🟢 Salesforce Certified Associate | ✅ Active |
 | 🟢 Salesforce AI Associate | ✅ Active |
-| 🟢 Salesforce AI Specialist | ✅ Active |
+| 🟢 Salesforce Agentforce Specialist | ✅ Active |
 | 🟢 Salesforce Data Cloud Consultant | ✅ Active |
 | 🟢 Salesforce Marketing Associate | ✅ Active |
 | 🟢 Marketing Cloud Administrator | ✅ Active |
@@ -87,6 +87,9 @@ public class MarceloGaete {
 
 ## 📌 Featured Projects
 
+### 🏦 [Cliente 360 Bancario + Next Best Action](https://github.com/Marcelo-Gaetem-1/cliente-360-bancario)
+> End-to-end Customer 360 for a Chilean bank: CRM + core banking (S3) unified by national ID in Data 360, Calculated Insight → Copy Field → Flow alerts, and an Agentforce agent that tells the relationship manager who to call and what to offer. Tested end to end, with 32 documented design decisions.
+
 ### 🤖 [Salesforce AI Case Summarizer](https://github.com/Marcelo-Gaetem-1/salesforce-ai-case-summarizer)
 > Apex + Flow + LWC integration with AI to auto-generate case summaries, detect tone, sentiment score, and recommendations.
 
@@ -110,7 +113,7 @@ public class MarceloGaete {
 2023 ──── Salesforce Consultant @ Deloitte
           └─ Sales Cloud · Service Cloud · Marketing Cloud · Flow · Apex · LWC
 
-2025 ──── Salesforce Consultant @ GFT Technologies
+2025 ──── Salesforce Technical Lead @ GFT Technologies
           └─ Data Cloud · AI · Advanced Integrations · DevOps (Flosum)
 
 2026 ──── [NOW] Platform App Builder 🔥 → Platform Developer I
