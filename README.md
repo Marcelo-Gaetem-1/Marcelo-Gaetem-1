@@ -1,151 +1,94 @@
 <div align="center">
 
-# Hi, I'm Marcelo Gaete 👋
-### Salesforce Technical Lead → Architect in progress 🏗️
+# Marcelo Gaete
 
-**Apex · LWC · Flow Builder · Integrations · Data Cloud · AI**
+**Salesforce Technical Lead · Data 360 · Agentforce · on the Architect track**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcelo_Gaete-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-gaete-492195190/)
-[![Trailhead](https://img.shields.io/badge/Trailhead-Profile-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/mgaete10)
-[![Chile](https://img.shields.io/badge/📍_Chile-Remote_/_Hybrid-green?style=for-the-badge)](https://www.linkedin.com/in/marcelo-gaete-492195190/)
+I design Salesforce solutions end to end and document why each piece is built the way it is.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcelo_Gaete-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-gaete-492195190/)
+[![Trailblazer](https://img.shields.io/badge/Trailblazer-mgaete10-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/mgaete10)
+![Location](https://img.shields.io/badge/Chile-Remote_%2F_Hybrid-2E7D32?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About
 
-Salesforce Technical Lead with **3+ years of hands-on experience** designing and implementing scalable solutions across **Sales Cloud, Service Cloud, Marketing Cloud, and Data Cloud**. Currently **Technical Lead at GFT Technologies**, previously at **Deloitte** where I led automation, integration, and development projects for enterprise clients.
+Salesforce Technical Lead at **GFT Technologies**, working with banking clients in Chile. Before that, 2.5 years in Salesforce consulting at **Deloitte** across Sales Cloud, Service Cloud and Marketing Cloud, with Flow, Apex, LWC and integrations.
 
-My path: **Consultant → Developer → Architect**. Every project I build is a step toward the Salesforce CTA.
+What I bring to a project:
 
-```apex
-public class MarceloGaete {
-    
-    String currentRole     = 'Salesforce Technical Lead @ GFT Technologies';
-    String focus           = 'Apex · LWC · Flow · REST Integrations · Data Cloud · AI';
-    String goal            = 'Salesforce Application Architect → CTA';
-    String superpower      = 'Turning complex business processes into elegant Salesforce solutions';
-    Boolean openToWork     = true;
+- **Standard before custom.** I check what the platform already does before writing code, and I write down what I ruled out.
+- **Decisions on paper.** My projects ship with decision logs and ADRs, not only code.
+- **Nothing is done until it is tested.** Every result in these repos was verified in a live org.
 
-    List<String> currentlyLearning = new List<String>{
-        'Platform App Builder — in progress 🔥',
-        'Platform Developer I — next up',
-        'Architecture Design Patterns',
-        'Integration & Data Architecture'
-    };
-}
-```
+Open to Salesforce Consultant, Developer and Architect roles, remote or hybrid, LATAM or global.
 
 ---
 
-## 🏅 Salesforce Certifications
+## Featured work
 
-| Certification | Status |
+### 🏦 [Customer 360 for a bank + Next Best Action](https://github.com/Marcelo-Gaetem-1/cliente-360-bancario)
+`Data 360` `Identity Resolution` `Calculated Insights` `Flow` `Agentforce` `Prompt Builder` `Amazon S3`
+
+A Chilean bank's customers live in the CRM and in the core banking system, with their national ID typed in different formats. Data 360 unifies them (23 records → 14 customers), calculates balance and inactivity, a Flow alerts the relationship manager, and an Agentforce agent answers *"who should I call today?"* with a call script. 33 documented design decisions and a demo video.
+
+### 🏭 [DistribuYa — B2B distributor on Salesforce](https://github.com/Marcelo-Gaetem-1/distribuya)
+`Architect portfolio` `Well-Architected` `ADRs` `Apex` `Experience Cloud` `Platform Events` `B2B Commerce`
+
+A wholesale distributor platform designed as an Architect exercise: data and security model, credit approval automation (22 Apex tests), an LWC B2B portal POC, and a fit-gap analysis that led to adopting B2B Commerce instead of keeping the custom portal.
+
+### 🤖 [AI Case Summarizer](https://github.com/Marcelo-Gaetem-1/salesforce-ai-case-summarizer)
+`Apex` `Flow` `LWC` `AI`
+
+Summarizes a Case, detects the customer's tone and recommends the agent's next step, shown in a Lightning component on the record.
+
+### 📊 [Case Health Card](https://github.com/Marcelo-Gaetem-1/Case-Health-Card-Risk-Insights-for-Salesforce-Cases-LWC-Apex-)
+`LWC` `Apex`
+
+Risk score for Cases based on age, priority, owner and status changes, with the option to save the result back to the record.
+
+<details>
+<summary><b>More projects</b></summary>
+
+- [sf-cert-journey-app](https://github.com/Marcelo-Gaetem-1/sf-cert-journey-app): a Cert Tracker app built week by week while studying for Platform App Builder, one exam domain per feature.
+- [case-escalation-flow](https://github.com/Marcelo-Gaetem-1/case-escalation-flow): Case escalation with Flow + Apex, notifications and tasks.
+- [duplicate-contract-checker-flow](https://github.com/Marcelo-Gaetem-1/duplicate-contract-checker-flow): Screen Flow + invocable Apex to catch duplicate contracts.
+- [email-datatable-component](https://github.com/Marcelo-Gaetem-1/email-datatable-component): LWC to browse Case emails with filtering and pagination.
+
+</details>
+
+---
+
+## Certifications
+
+| Active | |
 |---|---|
-| 🟢 Salesforce Certified Associate | ✅ Active |
-| 🟢 Salesforce AI Associate | ✅ Active |
-| 🟢 Salesforce Agentforce Specialist | ✅ Active |
-| 🟢 Salesforce Data Cloud Consultant | ✅ Active |
-| 🟢 Salesforce Marketing Associate | ✅ Active |
-| 🟢 Marketing Cloud Administrator | ✅ Active |
-| 🟢 Marketing Cloud Email Specialist | ✅ Active |
-| 🟢 Flosum Certified Professional | ✅ Active |
-| 🟢 Scrum Foundation Professional | ✅ Active |
-| 🔥 Platform App Builder | 📖 In progress |
-| 🎯 Platform Developer I | 🔜 Next |
-| 🎯 Application Architect | 🏁 Goal 2027 |
+| Salesforce Data Cloud Consultant | Salesforce Agentforce Specialist |
+| Salesforce AI Associate | Salesforce Certified Associate |
+| Marketing Cloud Administrator | Marketing Cloud Email Specialist |
+| Salesforce Marketing Associate | Flosum Certified Professional |
+| Scrum Foundation Professional | |
+
+**Next:** Platform App Builder (in progress) → Platform Developer I → Application Architect (2027 goal).
 
 ---
 
-## 🛠️ Tech Stack
+## Stack
 
-**Salesforce Core**
-
-![Apex](https://img.shields.io/badge/Apex-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![LWC](https://img.shields.io/badge/Lightning_Web_Components-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![Flow](https://img.shields.io/badge/Flow_Builder-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![SOQL](https://img.shields.io/badge/SOQL-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![Data Cloud](https://img.shields.io/badge/Data_Cloud-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-
-**Clouds**
-
-![Sales Cloud](https://img.shields.io/badge/Sales_Cloud-1798c1?style=flat-square)
-![Service Cloud](https://img.shields.io/badge/Service_Cloud-1798c1?style=flat-square)
-![Marketing Cloud](https://img.shields.io/badge/Marketing_Cloud-1798c1?style=flat-square)
-![Experience Cloud](https://img.shields.io/badge/Experience_Cloud-1798c1?style=flat-square)
-
-**Dev & Integration**
-
-![SFDX](https://img.shields.io/badge/SFDX-CLI-333?style=flat-square&logo=salesforce)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Flosum](https://img.shields.io/badge/Flosum-DevOps-E44D26?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Salesforce:** Data 360 · Agentforce · Prompt Builder · Flow · Apex · LWC · SOQL · Experience Cloud · Sales, Service and Marketing Cloud
+**Integration and DevOps:** REST APIs · Platform Events · Amazon S3 · Salesforce CLI · GitHub Actions · Flosum
 
 ---
 
-## 📌 Featured Projects
-
-### 🏦 [Cliente 360 Bancario + Next Best Action](https://github.com/Marcelo-Gaetem-1/cliente-360-bancario)
-> End-to-end Customer 360 for a Chilean bank: CRM + core banking (S3) unified by national ID in Data 360, Calculated Insight → Copy Field → Flow alerts, and an Agentforce agent that tells the relationship manager who to call and what to offer. Tested end to end, with 32 documented design decisions.
-
-### 🤖 [Salesforce AI Case Summarizer](https://github.com/Marcelo-Gaetem-1/salesforce-ai-case-summarizer)
-> Apex + Flow + LWC integration with AI to auto-generate case summaries, detect tone, sentiment score, and recommendations.
-
-### ⚡ [Case Escalation Flow](https://github.com/Marcelo-Gaetem-1/case-escalation-flow)
-> Automated case escalation system using Salesforce Flow + Apex with notifications and task creation.
-
-### 🔍 [Duplicate Contract Checker](https://github.com/Marcelo-Gaetem-1/duplicate-contract-checker-flow)
-> Screen Flow + Invocable Apex to detect duplicate contracts based on type and account.
-
-### 📧 [Email Datatable LWC](https://github.com/Marcelo-Gaetem-1/email-datatable-component)
-> Lightning Web Component for displaying case emails with modal view, Experience Cloud filtering, and pagination.
-
-### 💡 [Case Health Card](https://github.com/Marcelo-Gaetem-1/Case-Health-Card-Risk-Insights-for-Salesforce-Cases-LWC-Apex-)
-> Risk insights dashboard for Salesforce Cases — age tracking, ownership changes, risk score, Apex-backed analytics.
-
----
-
-## 🗺️ Architect Roadmap
+## Path
 
 ```
-2023 ──── Salesforce Consultant @ Deloitte
-          └─ Sales Cloud · Service Cloud · Marketing Cloud · Flow · Apex · LWC
-
-2025 ──── Salesforce Technical Lead @ GFT Technologies
-          └─ Data Cloud · AI · Advanced Integrations · DevOps (Flosum)
-
-2026 ──── [NOW] Platform App Builder 🔥 → Platform Developer I
-          └─ Target: Application Architect credentials
-
-2027 ──── Application Architect 🏗️
-          └─ Integration Architecture · Data Architecture · Security
-
-2028 ──── System Architect → CTA 🏆
+2019  Freelance web projects and Samsung web developer
+2023  Salesforce Consultant @ Deloitte
+2025  Salesforce Technical Lead @ GFT Technologies   ← now
+2027  Application Architect
+next  System Architect → CTA
 ```
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Marcelo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Marcelo-Gaetem-1&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Marcelo-Gaetem-1&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📫 Let's Connect
-
-I'm open to **Salesforce roles** (Consultant, Developer, Architect) — remote or hybrid, LATAM/global.
-
-[![LinkedIn](https://img.shields.io/badge/Let's_talk_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-gaete-492195190/)
-
----
-
-<div align="center">
-<i>"Architecture is not about what you build. It's about why you build it that way."</i>
-</div>
