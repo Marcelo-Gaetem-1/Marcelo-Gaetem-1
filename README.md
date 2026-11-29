@@ -33,7 +33,7 @@ Open to Salesforce Consultant, Developer and Architect roles, remote or hybrid, 
 ### 🏦 [Customer 360 for a bank + Next Best Action](https://github.com/Marcelo-Gaetem-1/cliente-360-bancario)
 `Data 360` `Identity Resolution` `Calculated Insights` `Flow` `Agentforce` `Prompt Builder` `Amazon S3`
 
-A Chilean bank's customers live in the CRM and in the core banking system, with their national ID typed in different formats. Data 360 unifies them, calculates balance and inactivity, a Flow alerts the relationship manager, and an Agentforce agent answers *"who should I call today?"* with a call script. Stress-tested at scale (8,786 records → 6,358 customers, every figure checked against an independent calculation), with security tested as real non-admin users. 38 documented design decisions and a demo video.
+A Chilean bank's customers live in the CRM and in the core banking system, with their national ID typed in different formats. Data 360 unifies them, calculates balance and inactivity, a Flow alerts the relationship manager, and an Agentforce agent answers *"who should I call today?"* with a call script. Stress-tested at scale (8,786 records → 6,358 customers, every figure checked against an independent calculation), with security tested as real non-admin users. 39 documented design decisions and a demo video.
 
 ### 🏭 [DistribuYa — B2B distributor on Salesforce](https://github.com/Marcelo-Gaetem-1/distribuya)
 `Architect portfolio` `Well-Architected` `ADRs` `Apex` `Experience Cloud` `Platform Events` `B2B Commerce`
